@@ -1,1 +1,1 @@
-Welcome to the Calculator wiki!
+This is a calculator software project for Yujiang Shan's Software Engineering class.
